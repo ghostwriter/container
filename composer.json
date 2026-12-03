@@ -48,7 +48,6 @@
         "boundwize/structarmed": "^0.18.9",
         "ghostwriter/coding-standard": "dev-main",
         "ghostwriter/phpunit-assertions": "^0.1.1",
-        "ghostwriter/testify": "^0.1.2",
         "mockery/mockery": "^1.6.15",
         "phpunit/phpunit": "^13.3.6"
     },
